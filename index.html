@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PilgrimFill user guide</title>
+<meta name="description" content="How to use the PilgrimFill browser extension.">
+<style>
+:root { color-scheme: light dark; --bg: #f1f5f9; --card: #fff; --text: #0f2137; --muted: #5b6b7f; --line: #d3dde7; --accent: #0f766e; --tint: #e6f2f0; }
+@media (prefers-color-scheme: dark) { :root { --bg: #0e1826; --card: #16243a; --text: #e6edf5; --muted: #a3b3c5; --line: #2b3d57; --accent: #5fd0c3; --tint: #14343a; } }
+* { box-sizing: border-box; margin: 0; }
+body { background: var(--bg); color: var(--text); font: 17px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+header { background: #1e3a5f; color: #fff; padding: 14px 20px; }
+header div { max-width: 720px; margin: auto; display: flex; align-items: center; gap: 12px; font-size: 19px; font-weight: 700; }
+main { max-width: 720px; margin: 28px auto 48px; padding: 36px 40px 40px; background: var(--card); border: 1px solid var(--line); border-radius: 14px; }
+h1 { font-size: 30px; line-height: 1.2; margin-bottom: 10px; }
+h2 { font-size: 20px; margin: 32px 0 8px; }
+h3 { font-size: 17px; margin: 24px 0 6px; }
+p + p, ul + p, p + ul, ol + p, p + ol, .table + p, p + .table, ul + .table, .table + ul { margin-top: 12px; }
+ul, ol { padding-left: 24px; }
+li > ul { margin-top: 6px; }
+.table { overflow-x: auto; margin: 12px 0; }
+table { width: 100%; border-collapse: collapse; font-size: 16px; }
+th, td { text-align: left; vertical-align: top; padding: 9px 12px 9px 0; border-bottom: 1px solid var(--line); }
+li + li { margin-top: 6px; }
+.date { color: var(--muted); font-size: 15px; margin: 6px 0 18px; }
+.short { background: var(--tint); border-radius: 10px; padding: 14px 18px; }
+code { font-size: .92em; overflow-wrap: anywhere; }
+a { color: var(--accent); }
+@media (max-width: 760px) { main { margin: 0; border: 0; border-radius: 0; padding: 26px 20px 40px; } h1 { font-size: 26px; } }
+</style>
+</head>
+<body>
+<header><div><svg aria-hidden="true" width="36" height="36" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96"><rect width="96" height="96" rx="21" fill="#0f766e"/><rect x="21" y="15" width="48" height="62" rx="7" fill="#fff"/><g fill="#1e3a5f"><rect x="30" y="27" width="30" height="7" rx="3.5"/><rect x="30" y="41" width="30" height="7" rx="3.5"/><rect x="30" y="55" width="17" height="7" rx="3.5"/></g><circle cx="66" cy="68" r="18.5" fill="#0f766e"/><circle cx="66" cy="68" r="14.5" fill="#1e3a5f"/><path d="M59 68.5l5 5 9.5-10.5" fill="none" stroke="#fff" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/></svg>PilgrimFill</div></header>
+<main>
+<h1>PilgrimFill user guide</h1>
+<p>PilgrimFill saves your group's details once and helps you fill the TTD booking form. It is an independent, unofficial tool. It is not affiliated with, endorsed by, or connected to Tirumala Tirupati Devasthanams (TTD).</p>
+<p class="short"><strong>The main thing to know:</strong> it fills what the form allows, helps you with the rest, and leaves the final check and submission to you. <strong>Always check every box, especially ID numbers, before you submit.</strong></p>
+<h2 id="set-up-once-before-booking-day">Set up (once, before booking day)</h2>
+<ol><li>Open the extension, read the data notice and accept it.</li><li>Choose a passphrase of at least 8 characters. <strong>It cannot be recovered</strong>, so keep it somewhere safe. See <a href="#if-you-forget-your-passphrase">If you forget your passphrase</a>.</li><li>Add your pilgrims (up to 10): name, age, gender, ID proof type (Aadhaar Card or Passport) and ID number.</li><li>Add your general details if you want them filled: email, city, state, country, pincode and gothram.</li><li>Put the pilgrims in the order you want with ▲ and ▼. Blank rows on the form are filled in that order.</li></ol>
+<p>Type names, ages and ID numbers exactly as they appear on the ID proof.</p>
+<h2 id="on-booking-day">On booking day</h2>
+<ol><li>Open your browser and <strong>unlock the extension with your passphrase</strong>. Do this early. It stays unlocked until you quit the browser, the extension updates or reloads, or you click <strong>Lock now</strong>.</li><li>Sign in on the TTD site, choose the <strong>number of people</strong>, and go to the pilgrim details page.</li><li>Click <strong>Fill All Details</strong>, or press <strong>Alt+Shift+F</strong> on the page.</li><li>If a hint appears on the page, follow it (see below).</li><li>Read the status message and check every box.</li><li>Fill anything that is left, solve the CAPTCHA and submit the form yourself.</li></ol>
+<h2 id="why-some-forms-need-a-few-clicks-from-you">Why some forms need a few clicks from you</h2>
+<p>TTD uses different forms for different bookings, and they don't all behave the same way. PilgrimFill always tries to fill everything first.</p>
+<div class="table"><table><thead><tr><th scope="col">The form</th><th scope="col">What happens</th></tr></thead><tbody><tr><td>Accepts all the choices</td><td>Everything you saved is filled. No hint appears.</td></tr><tr><td>Accepts Gender and ID type only from your own click</td><td>Name and age are filled. A hint asks you to choose the gender and ID type.</td></tr><tr><td>Accepts some choices only</td><td>Hints appear just for the ones that are left.</td></tr></tbody></table></div>
+<h3 id="following-the-hint">Following the hint</h3>
+<ol><li>The hint points at one box and tells you what to pick, for example "click here and choose Female".</li><li>Click the box and pick that choice.</li><li>The hint moves to the next box.</li><li>When you choose the ID type, the ID number is filled for you.</li></ol>
+<p>Good to know:</p>
+<ul><li>You can make the choices in any order.</li><li>Allow about 4 clicks per person: open and pick for gender, then for ID type.</li><li>If you pick a <strong>different ID type</strong> from the saved one, the ID number is left empty, because the saved number belongs to the other ID.</li><li><strong>Stop</strong> closes the hint. It also goes away if you lock the extension, refresh or leave the page, or take longer than 15 minutes. To bring it back, click <strong>Fill All Details</strong> again (unlock first if needed).</li></ul>
+<h2 id="what-happens-to-boxes-that-already-have-something-in-them">What happens to boxes that already have something in them</h2>
+<ul><li><strong>Details already entered are kept.</strong> If a box has a different value from your saved one, it is left as it is and the status message tells you.</li><li><strong>One exception:</strong> some forms start with a gender or ID type already selected. If that person's name is still blank, the selection is treated as the form's default and changed to your saved details. If the form refuses the change, the status message asks you to check it.</li><li><strong>People already on the form:</strong> if a row already shows a saved pilgrim's name, only their empty boxes are filled. Other pilgrims go into the next blank rows. A row with someone else's name is not touched.</li><li><strong>Clicking Fill again is safe.</strong> It only tries to complete what is missing.</li></ul>
+<h2 id="if-there-are-more-or-fewer-rows-than-pilgrims">If there are more or fewer rows than pilgrims</h2>
+<ul><li><strong>More pilgrims than rows:</strong> the extra pilgrims are skipped, and the message says how many. Choose more people on the TTD site, then fill again.</li><li><strong>More rows than pilgrims:</strong> the extra rows stay blank.</li></ul>
+<h2 id="the-buttons">The buttons</h2>
+<div class="table"><table><thead><tr><th scope="col">Button</th><th scope="col">What it does</th></tr></thead><tbody><tr><td>Fill All Details</td><td>Fills all pilgrims and the general details</td></tr><tr><td>Fill One</td><td>Fills the next saved pilgrim who isn't on the form yet</td></tr><tr><td>General Only</td><td>Fills only email, city, state, country, pincode and gothram</td></tr><tr><td>Inspect</td><td>Counts the rows and boxes on the page, for troubleshooting. It fills nothing.</td></tr></tbody></table></div>
+<p><strong>Automatic filling</strong> (under Settings) fills when a pilgrim form appears. It is off unless you turn it on, and it works only while the extension is unlocked. The same rules and hints apply.</p>
+<h2 id="what-the-messages-mean">What the messages mean</h2>
+<div class="table"><table><thead><tr><th scope="col">Message</th><th scope="col">What to do</th></tr></thead><tbody><tr><td>"10/10 fields"</td><td>Every saved pilgrim detail was filled. Still check the form.</td></tr><tr><td>"this form needs your own click for some choices"</td><td>Follow the hint on the page. The count is lower because those boxes are still waiting for you.</td></tr><tr><td>"not filled, please check: age"</td><td>Fill the boxes it names by hand.</td></tr><tr><td>"already had a different value and were left as is"</td><td>Compare those boxes with your ID proofs and correct them if needed.</td></tr><tr><td>"skipped - not enough rows"</td><td>Choose more people on the TTD site, then fill again.</td></tr><tr><td>"you chose a different ID type"</td><td>Type the ID number yourself, or choose the saved ID type and fill again.</td></tr><tr><td>"PilgrimFill is locked"</td><td>Click the extension icon, enter your passphrase, then fill again.</td></tr><tr><td>"PilgrimFill was updated"</td><td>Refresh the TTD page. Check first whether you'd lose anything you typed.</td></tr><tr><td>"Open the TTD booking page first"</td><td>Go to the TTD booking tab, refresh it and try again.</td></tr></tbody></table></div>
+<h2 id="what-it-does-not-do">What it does not do</h2>
+<ul><li>It does not submit the form, make payments, solve CAPTCHAs or enter OTPs.</li><li>It does not skip queues or improve your chance of getting a ticket.</li><li>It does not fill date of birth, mobile number, visa details, or anything else you can't save in it.</li><li>It does not upload photos or documents.</li><li>It works only on <code>ttdevasthanams.ap.gov.in</code> and <code>tirupatibalaji.ap.gov.in</code>.</li></ul>
+<p>If TTD changes a form or words a label differently, some boxes may stay empty. If it isn't clear which person a box belongs to, PilgrimFill leaves it empty instead of guessing.</p>
+<h2 id="backups-and-their-passphrase">Backups and their passphrase</h2>
+<p><strong>Export JSON</strong> saves your pilgrims and general details to a file. The contents are locked with the passphrase you are using at that moment.</p>
+<ul><li><strong>What others can see:</strong> anyone can open the file in a text editor, but the details appear only as scrambled text. Your computer won't ask for a password.</li><li><strong>How to open it:</strong> only PilgrimFill can read it. Click <strong>Import JSON</strong> and choose the file.</li><li><strong>What importing does:</strong> the details in the file replace the ones saved now. You are asked before anything is replaced.</li></ul>
+<div class="table"><table><thead><tr><th scope="col">Your situation</th><th scope="col">Can you import the backup?</th></tr></thead><tbody><tr><td>Same passphrase as when you exported it</td><td>Yes. You are asked for it only if you have since deleted all data, or are on another browser or computer.</td></tr><tr><td>New passphrase, and you remember the old one</td><td>Yes. Enter the <strong>old</strong> passphrase when asked.</td></tr><tr><td>New passphrase, and you forgot the old one</td><td>No. Nobody can open that file.</td></tr></tbody></table></div>
+<p>After you import an old backup, your details are saved under your <strong>new</strong> passphrase. Export a new backup then, so you no longer depend on the old passphrase.</p>
+<p>To keep backups safe:</p>
+<ul><li>Use a passphrase that is hard to guess, such as a few random words. Someone who has the file can keep guessing.</li><li>Don't send or store the passphrase together with the file.</li><li><strong>Backups made before version 1.7.0 are not encrypted.</strong> Anyone who opens one can read the ID numbers. You can still import them. Then export a new backup, check that it imports, and delete the old file.</li></ul>
+<h2 id="if-you-forget-your-passphrase">If you forget your passphrase</h2>
+<p><strong>Nobody can recover or reset it, including the developer.</strong> It is never stored or sent anywhere, and without it your saved details can't be opened. You can try as many times as you like, but if you can't remember it, you need to start again:</p>
+<ol><li>Open the extension. On the <strong>Locked</strong> screen, click <strong>Delete all data</strong> and confirm. This permanently removes the saved pilgrims, general details and settings from this browser.</li><li>Accept the data notice again and choose a new passphrase.</li><li>Get your details back in one of two ways:<ul><li><strong>Import a backup</strong>, if you have one and know the passphrase that was in use when you exported it. A backup made with the forgotten passphrase won't open either.</li><li><strong>Enter the details again</strong> from your ID proofs.</li></ul></li></ol>
+<p><strong>Forgotten it, but the extension is still unlocked?</strong> Before you quit the browser or click Lock now, open each pilgrim with ✎ and note the details somewhere safe. Don't rely on a new export, because it uses the same forgotten passphrase.</p>
+<p>Your TTD account and bookings are not affected. On booking day you can still fill the form by hand.</p>
+<p><strong>To avoid this:</strong> keep the passphrase in a password manager or another safe place, and unlock the extension well before booking time so you find out early if there is a problem.</p>
+<h2 id="your-data">Your data</h2>
+<ul><li>Details are saved only in your browser, encrypted with your passphrase. Nothing is sent to the developer.</li><li>They go only to the TTD page you fill. Once they are in the form, TTD's website can read them, just as if you had typed them.</li><li>On a shared computer, click <strong>Lock now</strong> when you finish.</li><li><strong>Export JSON</strong> makes an encrypted backup. See <a href="#backups-and-their-passphrase">Backups and their passphrase</a>.</li><li><strong>Delete all data</strong> (under Settings) removes everything from this browser. Backup files you exported are separate, so delete those yourself.</li><li>If you save details for other people, please make sure they agree.</li></ul>
+</main>
+</body>
+</html>
